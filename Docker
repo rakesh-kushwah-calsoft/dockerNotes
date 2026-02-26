@@ -1,0 +1,16 @@
+Que1. What is a Dcoker
+Ans1. Docker is an OS‑level virtualization (or containerization) platform,
+which allows applications to share the host OS kernel instead of running a separate guest OS like in traditional virtualization.
+This design makes Docker containers lightweight, fast, and portable, while keeping them isolated from one another.
+
+Que2. What is container?
+Ans2. A container is an OS-level virtualization mechanism that isolates an application from the host system and
+other applications while sharing the host operating system kernel.
+# Key Characteristics
+- Lightweight – Does not include a full operating system.
+- Portable – Runs the same on any system that supports a container runtime.
+- Isolated – Uses kernel features (namespaces, cgroups) to separate processes.
+- Consistent – Eliminates environment differences ("works on my machine" problem).
+
+Que3. What is docker dmain
+Ans3. Docker daemon (dockerd) is the background service that manages Docker objects like containers, images, networks, and volumes by handling Docker API requests.
